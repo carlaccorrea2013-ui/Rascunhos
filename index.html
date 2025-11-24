@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashcards ENEM</title>
+  <style>
+    body { font-family: Arial; display: flex; justify-content: center; padding: 40px; }
+    #card { width: 300px; min-height: 200px; border: 2px solid #333; 
+            border-radius: 12px; padding: 20px; 
+            display: flex; align-items: center; justify-content: center; 
+            text-align: center; cursor: pointer; }
+    #buttons { margin-top: 20px; text-align: center; }
+    button { padding: 8px 16px; margin: 5px; }
+  </style>
+</head>
+<body>
+
+  <div id="card">Carregando…</div>
+
+  <div id="buttons">
+    <button onclick="prevCard()">Anterior</button>
+    <button onclick="nextCard()">Próximo</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
